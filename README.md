@@ -2,7 +2,7 @@
 
 A modern, responsive Photography Workflow Management System built to simplify and organize the daily workflow of photographers.
 
-**Live Demo:** https://frame-flow-jxw7wvzga-maheecse.vercel.app/
+**Live Demo:** https://frame-flow-jufv64osn-maheecse.vercel.app/
 
 **GitHub Repository:** https://github.com/maheecse/FrameFlow
 
@@ -134,7 +134,7 @@ It provides photographers with a centralized platform to manage clients, project
 
 The application is deployed using Vercel.
 
-**Live Website:** https://frame-flow-jxw7wvzga-maheecse.vercel.app/
+**Live Website:** https://frame-flow-jufv64osn-maheecse.vercel.app/
 
 ---
 
