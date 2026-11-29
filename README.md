@@ -1,44 +1,143 @@
 # FrameFlow – Photography Workflow Manager
 
-**Capture Moments. Manage Everything.**
+A modern, responsive Photography Workflow Management System built to simplify and organize the daily workflow of photographers.
 
-FrameFlow is a responsive React single-page application for organizing a photography studio. It brings projects, clients, shoot schedules and delivery progress together in one clean workspace.
+**Live Demo:** https://frame-flow-jxw7wvzga-maheecse.vercel.app/
 
-## Features
-- Dashboard with live project, client, shoot and delivery statistics
-- Project CRUD, category/status filtering, search and project details
-- Client CRUD, email validation, linked project overview
-- Shoot schedule CRUD with date, time, location and project selection
-- Delivery tracking with editing progress and delivery status controls
-- LocalStorage persistence with realistic starter records
-- Responsive desktop sidebar and mobile navigation
-- Toast feedback, inline form validation and delete confirmation
-- React Router SPA navigation and Vercel rewrite configuration
+**GitHub Repository:** https://github.com/maheecse/FrameFlow
 
-## Technology stack
-React 18, Vite, JavaScript, Tailwind CSS 4, React Router DOM, Lucide React, Sonner and Radix UI primitives. The interface follows shadcn/ui design conventions with lightweight reusable components to keep the source beginner-friendly.
+## About The Project
 
-## Installation
+FrameFlow is designed to help photographers manage their photography business from a single dashboard.
+
+Instead of managing clients, photoshoot projects, schedules, and deliveries separately, FrameFlow brings these essential tasks together in one organized platform.
+
+The application provides a clean dashboard, easy project management, client records, shoot scheduling, and delivery tracking.
+
+## Main Features
+
+### 1. Dashboard
+
+- Overview of photography activities.
+- Total projects and client statistics.
+- Upcoming photoshoot information.
+- Pending delivery overview.
+- Dynamic statistics based on project data.
+
+### 2. Projects Management
+
+- Create new photography projects.
+- Edit existing project information.
+- Delete projects.
+- Track project status and progress.
+- Organize photography assignments.
+
+### 3. Clients Management
+
+- Add new clients.
+- Store client information.
+- Update and delete client records.
+- Connect clients with their photography projects.
+
+### 4. Schedule Management
+
+- Organize photoshoot schedules.
+- Manage shoot dates and times.
+- Keep track of upcoming photography sessions.
+
+### 5. Deliveries Management
+
+- Track photo delivery progress.
+- Manage delivery statuses.
+- Monitor pending and completed deliveries.
+
+## Additional Features
+
+- Create, Read, Update, and Delete (CRUD) operations.
+- Search and filtering functionality.
+- Form validation.
+- LocalStorage-based data persistence.
+- Responsive user interface.
+- Toast notifications and dialog interactions.
+- Navigation between different application pages.
+
+## Technology Stack
+
+| Technology       | Purpose                           |
+| ---------------- | --------------------------------- |
+| React.js         | Frontend UI development           |
+| Vite             | Development server and build tool |
+| JavaScript       | Application logic                 |
+| Tailwind CSS     | Styling and responsive design     |
+| React Router DOM | Page navigation                   |
+| Lucide React     | Icons                             |
+| Radix UI         | UI interaction primitives         |
+| LocalStorage     | Client-side data persistence      |
+
+## Application Pages
+
+| Page       | Route         |
+| ---------- | ------------- |
+| Dashboard  | `/`           |
+| Projects   | `/projects`   |
+| Clients    | `/clients`    |
+| Schedule   | `/schedule`   |
+| Deliveries | `/deliveries` |
+
+## Installation & Setup
+
+Follow these steps to run FrameFlow locally.
+
+**1. Clone the repository**
+
+```bash
+git clone https://github.com/maheecse/FrameFlow.git
+```
+
+**2. Navigate to the project directory**
+
+```bash
+cd FrameFlow
+```
+
+**3. Install dependencies**
+
 ```bash
 npm install
+```
+
+**4. Start the development server**
+
+```bash
 npm run dev
 ```
-Open the local URL printed by Vite (usually `http://localhost:5173`).
 
-## Production build
+**5. Build for production**
+
 ```bash
 npm run build
-npm run preview
 ```
 
-## Screenshots
-Add screenshots of the dashboard, projects, clients, schedule and deliveries here after running the app.
+## Data Storage
+
+FrameFlow uses browser LocalStorage to persist application data.
+
+This means the application can save and retrieve data locally without requiring a separate backend server or database.
+
+## Project Purpose
+
+The main goal of FrameFlow is to make photography workflow management easier, faster, and more organized.
+
+It provides photographers with a centralized platform to manage clients, projects, schedules, and photo deliveries efficiently.
 
 ## Deployment
-- GitHub repository: `https://github.com/your-username/frameflow`
-- Live deployment: `https://your-project.vercel.app`
 
-Import the repository into Vercel and use the default Vite build command (`npm run build`) and output directory (`dist`). `vercel.json` includes an SPA rewrite so direct route visits and refreshes resolve to the React app.
+The application is deployed using Vercel.
 
-## Data
-All records are stored in browser LocalStorage using `frameflow_projects`, `frameflow_clients`, `frameflow_schedules` and `frameflow_deliveries`. Use the browser's site data controls to reset the demo dataset.
+**Live Website:** https://frame-flow-jxw7wvzga-maheecse.vercel.app/
+
+---
+
+**Developed by Mahee**
+
+CSE Student | Photographer | Developer
